@@ -1,0 +1,1 @@
+window.APP_CONFIG={CLIENT_ID:"349b32omCID7xSOPWIuio",REDIRECT_URI:"https://huga181.github.io/AutoTrendPro-3.4/callback.html",WEBSITE_URL:"https://huga181.github.io/AutoTrendPro-3.4/",OAUTH_WORKER_URL:"https://autotradepro-oauth.ntshwanetombstones.workers.dev",OAUTH_AUTH_URL:"https://auth.deriv.com/oauth2/auth",SCOPE:"trade account_manage",VERSION:"3.9"};
